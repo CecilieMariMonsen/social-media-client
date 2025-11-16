@@ -62,6 +62,3 @@ export default async () => {
   const view = await route();
   renderView(view);
 };
-
-const test = "hei";
-console.log(test);
